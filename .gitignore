@@ -1,0 +1,21 @@
+# Xcode & Apple
+.DS_Store
+xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+build/
+*.app
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# IDE & Editor
+.vscode/
+*.swp
+*~
+
+# Temporary / Database
+*.sqlite-wal
+*.sqlite-shm
+*.log
